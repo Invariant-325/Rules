@@ -1,0 +1,372 @@
+{
+  "lists": [
+    [
+      "🏠 全球直连",
+      "bm",
+      "Lan/Lan.list"
+    ],
+    [
+      "🏠 全球直连",
+      "local",
+      "Direct.list"
+    ],
+    [
+      "🏠 全球直连",
+      "bm",
+      "NTPService/NTPService.list"
+    ],
+    [
+      "🚀 节点选择",
+      "local",
+      "Proxylite.list"
+    ],
+    [
+      "🛡️ iCloudPrivate",
+      "bm",
+      "iCloudPrivateRelay/iCloudPrivateRelay.list"
+    ],
+    [
+      "🍏 AppleProxy",
+      "bm",
+      "AppleProxy/AppleProxy.list"
+    ],
+    [
+      "🍎 Apple",
+      "local",
+      "Apple.list"
+    ],
+    [
+      "🍎 Apple",
+      "bm",
+      "Apple/Apple.list"
+    ],
+    [
+      "☁️ OneDrive",
+      "bm",
+      "OneDrive/OneDrive.list"
+    ],
+    [
+      "🔎 Bing",
+      "bm",
+      "Bing/Bing.list"
+    ],
+    [
+      "🪟 Microsoft",
+      "local",
+      "Microsoft.list"
+    ],
+    [
+      "🪟 Microsoft",
+      "bm",
+      "Microsoft/Microsoft.list"
+    ],
+    [
+      "🤖 OpenAI",
+      "bm",
+      "OpenAI/OpenAI.list"
+    ],
+    [
+      "💎 Gemini",
+      "local",
+      "Gemini.list"
+    ],
+    [
+      "🧠 AI",
+      "local",
+      "OtherAI.list"
+    ],
+    [
+      "🏠 全球直连",
+      "acl",
+      "GoogleCN.list"
+    ],
+    [
+      "☁️ Google Drive",
+      "local",
+      "GoogleDrive.list"
+    ],
+    [
+      "🔔 FCM",
+      "local",
+      "GoogleFCM.list"
+    ],
+    [
+      "🔔 FCM",
+      "bm",
+      "GoogleFCM/GoogleFCM.list"
+    ],
+    [
+      "▶️ YouTube",
+      "bm",
+      "YouTube/YouTube.list"
+    ],
+    [
+      "🔍 Google",
+      "local",
+      "Google.list"
+    ],
+    [
+      "🔍 Google",
+      "bm",
+      "Google/Google.list"
+    ],
+    [
+      "🐙 GitHub",
+      "bm",
+      "GitHub/GitHub.list"
+    ],
+    [
+      "🧑‍💻 开发服务",
+      "bm",
+      "GitLab/GitLab.list"
+    ],
+    [
+      "🧑‍💻 开发服务",
+      "bm",
+      "Docker/Docker.list"
+    ],
+    [
+      "🧑‍💻 开发服务",
+      "bm",
+      "Developer/Developer.list"
+    ],
+    [
+      "💬 Discord",
+      "bm",
+      "Discord/Discord.list"
+    ],
+    [
+      "👽 Reddit",
+      "bm",
+      "Reddit/Reddit.list"
+    ],
+    [
+      "🐦 Twitter(X)",
+      "local",
+      "Twitter.list"
+    ],
+    [
+      "🐦 Twitter(X)",
+      "bm",
+      "Twitter/Twitter.list"
+    ],
+    [
+      "📸 Instagram",
+      "bm",
+      "Instagram/Instagram.list"
+    ],
+    [
+      "📞 WhatsApp",
+      "bm",
+      "Whatsapp/Whatsapp.list"
+    ],
+    [
+      "👥 Facebook",
+      "bm",
+      "Facebook/Facebook.list"
+    ],
+    [
+      "✈️ Telegram",
+      "bm",
+      "Telegram/Telegram.list"
+    ],
+    [
+      "🟣 Twitch",
+      "bm",
+      "Twitch/Twitch.list"
+    ],
+    [
+      "🎨 Pixiv",
+      "bm",
+      "Pixiv/Pixiv.list"
+    ],
+    [
+      "🎬 Netflix",
+      "bm",
+      "Netflix/Netflix.list"
+    ],
+    [
+      "🏰 Disney+",
+      "bm",
+      "Disney/Disney.list"
+    ],
+    [
+      "🎶 TikTok",
+      "bm",
+      "TikTok/TikTok.list"
+    ],
+    [
+      "🎵 Spotify",
+      "bm",
+      "Spotify/Spotify.list"
+    ],
+    [
+      "🛒 Amazon",
+      "bm",
+      "Amazon/Amazon.list"
+    ],
+    [
+      "💳 PayPal",
+      "bm",
+      "PayPal/PayPal.list"
+    ],
+    [
+      "📚 学术网站",
+      "bm",
+      "Wikipedia/Wikipedia.list"
+    ],
+    [
+      "📚 学术网站",
+      "bm",
+      "Scholar/Scholar.list"
+    ],
+    [
+      "🏠 全球直连",
+      "bm",
+      "SteamCN/SteamCN.list"
+    ],
+    [
+      "🎮 Steam",
+      "local",
+      "Steam.list"
+    ],
+    [
+      "🎮 Steam",
+      "bm",
+      "Steam/Steam.list"
+    ],
+    [
+      "🕹️ Epic",
+      "bm",
+      "Epic/Epic.list"
+    ],
+    [
+      "🟥 EA",
+      "local",
+      "EA.list"
+    ],
+    [
+      "🟥 EA",
+      "bm",
+      "EA/EA.list"
+    ],
+    [
+      "🟩 Xbox",
+      "bm",
+      "Xbox/Xbox.list"
+    ],
+    [
+      "✨ HoYoverse",
+      "bm",
+      "HoYoverse/HoYoverse.list"
+    ],
+    [
+      "🎲 其他游戏",
+      "local",
+      "Game.list"
+    ],
+    [
+      "🎲 其他游戏",
+      "bm",
+      "Game/Game.list"
+    ],
+    [
+      "🇨🇳 国内游戏下载",
+      "bm",
+      "Game/GameDownloadCN/GameDownloadCN.list"
+    ],
+    [
+      "🌐 国外游戏下载",
+      "bm",
+      "Game/GameDownload/GameDownload.list"
+    ],
+    [
+      "📺 国内媒体",
+      "bm",
+      "ChinaMedia/ChinaMedia.list"
+    ],
+    [
+      "🌍 国外媒体",
+      "acl",
+      "ProxyMedia.list"
+    ],
+    [
+      "🇨🇳 CloudCN",
+      "bm",
+      "Cloud/CloudCN/CloudCN.list"
+    ],
+    [
+      "🌐 CloudGlobal",
+      "bm",
+      "Cloud/CloudGlobal/CloudGlobal.list"
+    ],
+    [
+      "📶 Speedtest",
+      "bm",
+      "Speedtest/Speedtest.list"
+    ],
+    [
+      "🧪 检测",
+      "local",
+      "Check.list"
+    ],
+    [
+      "🏠 全球直连",
+      "local",
+      "BTracker.list"
+    ],
+    [
+      "🏠 全球直连",
+      "bm",
+      "PrivateTracker/PrivateTracker.list"
+    ],
+    [
+      "🏠 全球直连",
+      "bm",
+      "Download/Download.list"
+    ],
+    [
+      "🚀 节点选择",
+      "local",
+      "Proxy.list"
+    ],
+    [
+      "🏠 全球直连",
+      "bm",
+      "ChinaMax/ChinaMax.list"
+    ],
+    [
+      "🚀 节点选择",
+      "acl",
+      "ProxyGFWlist.list"
+    ],
+    [
+      "🚀 节点选择",
+      "bm",
+      "Global/Global.list"
+    ]
+  ],
+  "ipv6": {
+    "Lan": "Lan/Lan.list",
+    "ChinaIPs": "ChinaIPs/ChinaIPs.list",
+    "ChinaMax": "ChinaMax/ChinaMax.list",
+    "CloudCN": "Cloud/CloudCN/CloudCN.list",
+    "Cloudflare": "Cloudflare/Cloudflare.list",
+    "STUN": "STUN/STUN.list",
+    "Netflix": "Netflix/Netflix.list",
+    "YouTube": "YouTube/YouTube.list",
+    "Twitch": "Twitch/Twitch.list",
+    "GlobalMedia": "GlobalMedia/GlobalMedia.list",
+    "Telegram": "Telegram/Telegram.list",
+    "Google": "Google/Google.list",
+    "Apple": "Apple/Apple.list",
+    "Naver": "Naver/Naver.list",
+    "Yandex": "Yandex/Yandex.list",
+    "MEGA": "MEGA/MEGA.list",
+    "TeamViewer": "TeamViewer/TeamViewer.list",
+    "Opera": "Opera/Opera.list",
+    "CloudGlobal": "Cloud/CloudGlobal/CloudGlobal.list",
+    "AmazonCloud": "Cloud/AmazonCloud/AmazonCloud.list",
+    "AkamaiCloud": "Cloud/AkamaiCloud/AkamaiCloud.list"
+  }
+}
