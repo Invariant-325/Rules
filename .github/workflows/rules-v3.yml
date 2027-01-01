@@ -1,0 +1,47 @@
+name: Build public Mihomo rules
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 18 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '*.list'
+      - 'v3/*.py'
+      - 'v3/*.json'
+      - 'v3/cn6.txt'
+      - '.github/workflows/rules-v3.yml'
+permissions:
+  contents: write
+concurrency:
+  group: public-rules-main
+  cancel-in-progress: false
+jobs:
+  compile:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Install verified compiler for this run
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --retry 3 --max-time 120 \
+            https://github.com/MetaCubeX/mihomo/releases/download/v1.19.36/mihomo-linux-amd64-compatible-v1.19.36.gz -o mihomo.gz
+          echo 'fd5dffb1d8b3a9428fc63b42dc31c7620165cb46a76e0fe313eb1d41ef4d0f69  mihomo.gz' | sha256sum -c -
+          gzip -d mihomo.gz
+          chmod 755 mihomo
+      - name: Compile and round-trip check
+        run: python3 v3/build.py "$RUNNER_TEMP/mihomo"
+      - name: Publish changed rules only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add -- v3/dist
+          if git diff --cached --quiet; then echo "Rules unchanged"; exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public rule data'
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
